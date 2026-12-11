@@ -15,4 +15,4 @@
 ЕСЛИ НЕ РАБОТАЕТ ПРОБУЙ [ЭТО]
 (https://github.com/commensal/NoDpiTube/releases/tag/v32.80)
 
-Или NetVPN
+Или NetFix Mobile или NetVPN
